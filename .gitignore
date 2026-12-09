@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+**/.env
+**/.env.*
+!**/.env.example
+
+node_modules/
+.next/
+target/
+# IDE settings
+.vscode/
+.idea/
+
+# Local logs
+*.log
